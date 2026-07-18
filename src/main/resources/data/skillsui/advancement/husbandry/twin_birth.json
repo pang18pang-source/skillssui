@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:husbandry/root",
+  "display": {
+    "icon": { "id": "minecraft:honeycomb" },
+    "title": { "text": "Honey!, We got Twins!" },
+    "description": { "text": "30% to breed 2 instead of 1 babies, expensive. " },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:mining/nether_vein",
+  "display": {
+    "icon": { "id": "minecraft:gold_ingot" },
+    "title": { "text": "Extra Gold" },
+    "description": { "text": "Chance for Nether Gold Ore to drop a bonus gold ingot, Useful." },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

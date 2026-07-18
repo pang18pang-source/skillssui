@@ -1,0 +1,5 @@
+{
+  "cost": 8,
+  "attribute": "skillsui:breed_cooldown",
+  "breedCooldownPercent": 50.0
+}

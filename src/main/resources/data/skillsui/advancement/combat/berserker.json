@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:combat/attack_damage",
+  "display": {
+    "icon": { "id": "minecraft:blaze_powder" },
+    "title": "Berserker",
+    "description": "Taking damage gives you strength, nice.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

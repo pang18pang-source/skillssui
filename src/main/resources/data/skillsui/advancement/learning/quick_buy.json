@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:learning/buy_max",
+  "display": {
+    "icon": { "id": "minecraft:comparator" },
+    "title": "Controlled Buying",
+    "description": "Scroll over a multi-tier upgrade to set exactly how many tiers Buy Max purchases per click, instead of always buying every tier you can afford.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

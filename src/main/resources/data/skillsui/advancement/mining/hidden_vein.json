@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:mining/root",
+  "display": {
+    "icon": { "id": "minecraft:raw_iron" },
+    "title": { "text": "Hidden Ores" },
+    "description": { "text": "Small chance to find bonus ores hidden in stone as you mine, get lucky and find diamonds!" },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

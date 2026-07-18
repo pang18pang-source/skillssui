@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:learning/qol",
+  "display": {
+    "icon": { "id": "minecraft:spyglass" },
+    "title": "Tree Search",
+    "description": "Adds a search bar to the skill tree - type a node's name to highlight it, dim everything else, and mark other tabs that have a match.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

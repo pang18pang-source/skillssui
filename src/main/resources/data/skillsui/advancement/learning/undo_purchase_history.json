@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:learning/undo_purchase",
+  "display": {
+    "icon": { "id": "minecraft:clock" },
+    "title": "Purchase History",
+    "description": "Undo Purchase can now revert any of your last 3 purchases, not just the very last one.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

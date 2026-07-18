@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:learning/undo_purchase",
+  "display": {
+    "icon": { "id": "minecraft:emerald" },
+    "title": "Better Refunds",
+    "description": "Undo Purchase now refunds 90% of the XP cost instead of 50%.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cost": 8,
+  "attribute": "skillsui:hidden_vein",
+  "oreChances": [
+    { "item": "minecraft:raw_iron", "percent": 1.0 },
+    { "item": "minecraft:raw_copper", "percent": 1.0 },
+    { "item": "minecraft:raw_gold", "percent": 0.5 },
+    { "item": "minecraft:coal", "percent": 3.0 },
+    { "item": "minecraft:redstone", "percent": 1.0 },
+    { "item": "minecraft:lapis_lazuli", "percent": 1.0 },
+    { "item": "minecraft:diamond", "percent": 0.1 },
+    { "item": "minecraft:emerald", "percent": 0.1 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "cost": 2,
+  "attribute": "skillsui:xp_boost",
+  "amount": 10.0,
+  "maxTier": 20,
+  "costPerTier": 2
+}

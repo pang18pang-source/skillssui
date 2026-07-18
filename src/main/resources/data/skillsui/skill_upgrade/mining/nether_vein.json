@@ -1,0 +1,10 @@
+{
+  "cost": 10,
+  "attribute": "skillsui:hidden_vein",
+  "oreScope": "nether",
+  "oreChances": [
+    { "item": "minecraft:gold_nugget", "percent": 3.0 },
+    { "item": "minecraft:quartz", "percent": 2.0 },
+    { "item": "minecraft:ancient_debris", "percent": 0.1 }
+  ]
+}

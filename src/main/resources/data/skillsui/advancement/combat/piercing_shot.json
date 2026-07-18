@@ -1,0 +1,22 @@
+{
+  "parent": "skillsui:combat/ranged",
+  "display": {
+    "icon": { "id": "minecraft:spectral_arrow" },
+    "title": "Piercing Shot",
+    "description": "Arrows pierce through an extra target, per tier purchased. Buy it again to upgrade further.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tier1": { "trigger": "minecraft:impossible" },
+    "tier2": { "trigger": "minecraft:impossible" },
+    "tier3": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "tier1" ],
+    [ "tier2" ],
+    [ "tier3" ]
+  ]
+}

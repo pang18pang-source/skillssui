@@ -1,0 +1,23 @@
+{
+  "parent": "skillsui:combat/piercing_shot",
+  "display": {
+    "icon": { "id": "minecraft:crossbow" },
+    "title": { "text": "????????", "obfuscated": true },
+    "description": [
+      { "text": "Hint: ", "color": "green", "bold": false },
+      { "text": "Finish the challenge, straight through 5, with a difference.", "color": "green" }
+    ],
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "requirement": { "trigger": "minecraft:impossible" },
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "requirement" ],
+    [ "impossible" ]
+  ]
+}

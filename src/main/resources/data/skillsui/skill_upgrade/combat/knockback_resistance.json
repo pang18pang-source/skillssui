@@ -1,0 +1,8 @@
+{
+  "cost": 8,
+  "attribute": "minecraft:knockback_resistance",
+  "amount": 0.1,
+  "operation": "add_value",
+  "maxTier": 5,
+  "costPerTier": 4
+}

@@ -1,0 +1,7 @@
+{
+  "cost": 12,
+  "attribute": "skillsui:bow_speed",
+  "amount": 0.15,
+  "maxTier": 5,
+  "costPerTier": 6
+}

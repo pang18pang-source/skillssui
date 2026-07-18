@@ -1,0 +1,7 @@
+{
+  "cost": 12,
+  "attribute": "skillsui:axeman",
+  "amount": 0.2,
+  "maxTier": 5,
+  "costPerTier": 6
+}

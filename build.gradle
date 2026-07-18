@@ -1,0 +1,59 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+repositories {
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"skillsui" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Sodium (local jar) - dev-only, matches what's in the live instance
+	runtimeOnly files('libs/sodium-fabric-0.9.1+mc26.2.jar')
+
+	// Advancements Reloaded (local jar) - dev-only, used as a GUI style reference
+	runtimeOnly files('libs/advancements_reloaded-0.14.0-fabric-26.2.jar')
+
+	// Cloth Config (local jar) - used to build our own debug config screen
+	implementation files('libs/cloth-config-26.2.155.jar')
+
+	// Mod Menu (local jar) - lets players open our config screen from the mods list
+	implementation files('libs/modmenu-20.0.1.jar')
+
+	// Farmer's Delight (local jar) - dev-only, so farmersdelight: item ids resolve for icons
+	runtimeOnly files('libs/FarmersDelight-26.2-3.6.7+refabricated.jar')
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}

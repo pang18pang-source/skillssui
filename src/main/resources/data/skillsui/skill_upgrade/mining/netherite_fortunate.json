@@ -1,0 +1,7 @@
+{
+  "cost": 25,
+  "attribute": "skillsui:netherite_fortune",
+  "requiredCriterion": "requirement",
+  "revealedTitle": "Netherite Fortunate",
+  "revealedDescription": "Fortune now works on ancient debris - up to 2 bonus netherite scrap per block with Fortune III, instead of doing nothing."
+}

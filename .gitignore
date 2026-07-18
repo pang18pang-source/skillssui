@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+libs/
+
+# Minecraft/Fabric run directory (worlds, logs, configs from testing)
+run/
+
+# IDE
+.idea/
+*.iml
+out/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

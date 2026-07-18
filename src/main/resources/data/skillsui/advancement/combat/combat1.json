@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:combat/root",
+  "display": {
+    "icon": { "id": "minecraft:iron_sword" },
+    "title": "Melee",
+    "description": "Unlock Melee Upgrades! If you don't know melee stands for close combat.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

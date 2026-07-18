@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.chaoscubed.skillsui.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayerXpBoostMixin",
+    "AnimalBreedMixin",
+    "SecondWindMixin",
+    "FreeAnvilMixin",
+    "ItemCombinerMenuAccessor",
+    "EfficientEnchanterMixin",
+    "GrindstoneMenuAccessor",
+    "GrindstoneRefundMixin",
+    "AxemanMixin",
+    "BowMasteryDamageMixin",
+    "BowMasterySpeedMixin",
+    "CrossbowMasterySpeedMixin",
+    "PiercingShotMixin"
+  ]
+}

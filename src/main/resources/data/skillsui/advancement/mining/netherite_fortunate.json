@@ -1,0 +1,29 @@
+{
+  "parent": "skillsui:mining/nether_vein",
+  "display": {
+    "icon": { "id": "minecraft:netherite_scrap" },
+    "title": { "text": "????????", "obfuscated": true },
+    "description": [
+      { "text": "Hint: Under the nether, find a rare ore.", "color": "green", "bold": true }
+    ],
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "minecraft:ancient_debris" }
+        ]
+      }
+    },
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "requirement" ],
+    [ "impossible" ]
+  ]
+}

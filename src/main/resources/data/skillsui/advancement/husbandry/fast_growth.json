@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:husbandry/twin_birth",
+  "display": {
+    "icon": { "id": "minecraft:clock" },
+    "title": { "text": "Faster Growth" },
+    "description": { "text": "Baby animals grow up 50% faster." },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

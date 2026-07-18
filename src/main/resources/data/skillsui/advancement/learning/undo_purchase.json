@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:learning/qol",
+  "display": {
+    "icon": { "id": "minecraft:barrier" },
+    "title": "Undo Purchase",
+    "description": "Right-click your most recent purchase to undo it for a 50% XP refund. Only the single last thing you bought - buying anything else clears it.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

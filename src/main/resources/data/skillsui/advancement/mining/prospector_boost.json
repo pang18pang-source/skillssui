@@ -1,0 +1,36 @@
+{
+  "parent": "skillsui:mining/root",
+  "display": {
+    "icon": { "id": "minecraft:iron_pickaxe" },
+    "title": "Prospector Boost",
+    "description": "+0.5 Mining Efficiency, per tier purchased. Buy it again to upgrade further.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tier1": { "trigger": "minecraft:impossible" },
+    "tier2": { "trigger": "minecraft:impossible" },
+    "tier3": { "trigger": "minecraft:impossible" },
+    "tier4": { "trigger": "minecraft:impossible" },
+    "tier5": { "trigger": "minecraft:impossible" },
+    "tier6": { "trigger": "minecraft:impossible" },
+    "tier7": { "trigger": "minecraft:impossible" },
+    "tier8": { "trigger": "minecraft:impossible" },
+    "tier9": { "trigger": "minecraft:impossible" },
+    "tier10": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "tier1" ],
+    [ "tier2" ],
+    [ "tier3" ],
+    [ "tier4" ],
+    [ "tier5" ],
+    [ "tier6" ],
+    [ "tier7" ],
+    [ "tier8" ],
+    [ "tier9" ],
+    [ "tier10" ]
+  ]
+}

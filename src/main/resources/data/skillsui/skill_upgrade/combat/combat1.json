@@ -1,0 +1,6 @@
+{
+  "cost": 3,
+  "attribute": "minecraft:luck",
+  "operation": "add_value",
+  "amount": 0
+}

@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:learning/learning_boost",
+  "display": {
+    "icon": { "id": "minecraft:totem_of_undying" },
+    "title": { "text": "Nooo! My XP!" },
+    "description": { "text": "Keep all your XP levels when you die, no more worries and I can play survival now." },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

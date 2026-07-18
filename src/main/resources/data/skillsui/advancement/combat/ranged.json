@@ -1,0 +1,18 @@
+{
+  "parent": "skillsui:combat/root",
+  "display": {
+    "icon": { "id": "minecraft:crossbow" },
+    "title": "Ranged",
+    "description": "Unlock ranged weapon upgrades! Ranged stands for far fighting so something like that,",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "impossible" ]
+  ]
+}

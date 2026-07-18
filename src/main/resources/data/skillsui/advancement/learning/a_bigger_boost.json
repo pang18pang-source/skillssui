@@ -1,0 +1,38 @@
+{
+  "parent": "skillsui:learning/a_big_boost",
+  "display": {
+    "icon": { "id": "minecraft:writable_book" },
+    "title": { "text": "????????", "obfuscated": true },
+    "description": [
+      { "text": "Hint: ", "color": "green", "bold": false },
+      { "text": "Level up until you hit double a hundred. I know this isn't a good hint again.", "color": "green" }
+    ],
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific/player": {
+                "level": { "min": 200 }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "impossible": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [
+    [ "requirement" ],
+    [ "impossible" ]
+  ]
+}

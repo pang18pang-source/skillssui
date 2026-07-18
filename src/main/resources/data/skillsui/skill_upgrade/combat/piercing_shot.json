@@ -1,0 +1,7 @@
+{
+  "cost": 14,
+  "attribute": "skillsui:piercing_shot",
+  "amount": 1,
+  "maxTier": 3,
+  "costPerTier": 8
+}

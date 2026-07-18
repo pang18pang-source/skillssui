@@ -1,0 +1,8 @@
+{
+  "cost": 10,
+  "attribute": "minecraft:attack_damage",
+  "amount": 0.5,
+  "operation": "add_value",
+  "maxTier": 5,
+  "costPerTier": 5
+}

@@ -1,0 +1,8 @@
+{
+  "cost": 100,
+  "attribute": "skillsui:xp_boost",
+  "amount": 200.0,
+  "requiredCriterion": "requirement",
+  "revealedTitle": "A Bigger Boost",
+  "revealedDescription": "+200% XP Boost! That's an even bigger boost!"
+}

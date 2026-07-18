@@ -1,0 +1,6 @@
+{
+  "cost": 10,
+  "attribute": "minecraft:entity_interaction_range",
+  "amount": 1,
+  "operation": "add_value"
+}
